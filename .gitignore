@@ -1,0 +1,12 @@
+# build output
+AwayMode.exe
+*.pdb
+
+# downloaded by install.ps1
+bin/
+*.download
+
+# runtime files
+state.json
+layout.bin
+away.log
